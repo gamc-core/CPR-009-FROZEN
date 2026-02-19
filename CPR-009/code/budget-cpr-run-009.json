@@ -1,0 +1,16 @@
+{
+  "mode": "active",
+  "loop_ms": 8000,
+  "memory_budget_mb": 4096,
+  "entry_threshold": 1.2,
+  "baseline_window_ms": 300000,
+  "baseline_percentile": 25,
+  "exit_factor": 0.95,
+  "protect": [
+    "System",
+    "Idle",
+    "Registry",
+    "lsass.exe",
+    "wininit.exe"
+  ]
+}
